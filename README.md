@@ -24,7 +24,7 @@ I build and ship production web, mobile, and automated data systems using AI cod
 
 - **Product & Stack:** Full-stack SaaS platform built with `React`, `TypeScript`, `Tailwind`, `TradingView Lightweight Charts`, `Python / FastAPI`, `Capacitor iOS (TestFlight CI)`, `Stripe`, and `Linux / systemd`.
 - **Custom MCP QA Server:** Built a browser and mobile QA tool (`Chrome` + `WebKit`) speaking Model Context Protocol (MCP) so coding agents visually inspect and interact with the live UI across desktop and 3 iPhone sizes.
-- **Automated Quality & Self-Healing CI/CD:** Enforced 160 automated design, API, and data-truth checks (`Pytest`, `Vitest`) plus a production incident pipeline where live alerts trigger safe retries or hand off to headless Claude Code in GitHub Actions to open tested PRs—shipping only when speed and data gates pass.
+- **Automated Quality & Self-Healing CI/CD:** Enforced strict design, API, and data-truth rules backed by automated tests (`Pytest`, `Vitest`) plus a production incident pipeline where live alerts trigger safe retries or hand off to headless Claude Code in GitHub Actions to open tested PRs—shipping only when speed and data gates pass.
 
 ---
 
