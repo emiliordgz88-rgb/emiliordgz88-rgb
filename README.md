@@ -13,7 +13,11 @@ I build and ship production web, mobile, and automated data systems using AI cod
 ### Flagship Project — [PropsPal](https://propspal.com)
 *TradingView-style player-prop trading terminal for NBA, NFL, NHL, and MLB (Oct 2026 – Present · 1,000+ commits)*
 
-![PropsPal Desktop Trading Terminal](./propspal-terminal.png)
+![PropsPal Full Chart Terminal — Clear Rate, Indicators & Live Books](./propspal-full-chart.png)
+*Full Chart terminal: historical Clear Rate against nightly sportsbook lines, amber prop line, SMA overlays, Minutes pane, Game Log, and 17-book live odds ladder.*
+
+![PropsPal Games Slate & Prop Preview](./propspal-games-preview.png)
+*Games Slate & Prop Preview: live price-move tape, multi-game slate, signal cards, and in-place Prop Preview with Clear Rate bar chart and amber prop line.*
 
 - **Product & Stack:** Full-stack SaaS platform built with `React`, `TypeScript`, `Tailwind`, `TradingView Lightweight Charts`, `Python / FastAPI`, `Capacitor iOS (TestFlight CI)`, `Stripe`, and `Linux / systemd`.
 - **Custom MCP QA Server:** Built a browser and mobile QA tool (`Chrome` + `WebKit`) speaking Model Context Protocol (MCP) so coding agents visually inspect and interact with the live UI across desktop and 3 iPhone sizes.
