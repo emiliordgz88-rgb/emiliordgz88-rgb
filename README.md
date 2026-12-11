@@ -1,12 +1,12 @@
 # Emilio Rodriguez
 
 **AI Systems & Product Builder** · Greater Phoenix Area (Remote)  
-[PropsPal](https://propspal.com) · [LinkedIn](https://www.linkedin.com/in/emiliorodriguez-ai)
+[PropsPal](https://propspal.com) · [touch-qa-mcp](https://github.com/emiliordgz88-rgb/touch-qa-mcp) · [LinkedIn](https://www.linkedin.com/in/emiliorodriguez-ai)
 
 I build and ship production web, mobile, and automated data systems using AI coding agents (`Claude Code`, `Codex`, `Antigravity`)—owning product direction, system architecture, quality guardrails, automated testing, CI/CD, and live operations.
 
 > **2026 Snapshot:** **4,812 commits** (Top 1%) · **123-day streak** · **220+ PRs** · **8 private production repositories**  
-> *Source repositories are private IP—happy to walk through architecture, test harnesses, and live demos.*
+> *Product repositories are private IP; open-source tooling ([`touch-qa-mcp`](https://github.com/emiliordgz88-rgb/touch-qa-mcp)) is public below—happy to walk through architecture, test harnesses, and live demos.*
 
 ---
 
@@ -23,8 +23,17 @@ I build and ship production web, mobile, and automated data systems using AI cod
 *Native iOS app (Capacitor / TestFlight): multi-game slate with live Price Moves tape, touch-gesture trading chart with amber Clear Rate line and Book RSI, and Signals board.*
 
 - **Product & Stack:** Full-stack SaaS platform built with `React`, `TypeScript`, `Tailwind`, `TradingView Lightweight Charts`, `Python / FastAPI`, `Capacitor iOS (TestFlight CI)`, `Stripe`, and `Linux / systemd`.
-- **Custom MCP QA Server:** Built a browser and mobile QA tool (`Chrome` + `WebKit`) speaking Model Context Protocol (MCP) so coding agents visually inspect and interact with the live UI across desktop and 3 iPhone sizes.
+- **Custom MCP QA Server:** Built a browser and mobile QA tool (`Chrome` + `WebKit`) speaking Model Context Protocol (MCP) so coding agents visually inspect and interact with the live UI across desktop and 3 iPhone sizes — generalized and open-sourced as [`touch-qa-mcp`](https://github.com/emiliordgz88-rgb/touch-qa-mcp).
 - **Automated Quality & Self-Healing CI/CD:** Enforced strict design, API, and data-truth rules backed by automated tests (`Pytest`, `Vitest`) plus a production incident pipeline where live alerts trigger safe retries or hand off to headless Claude Code in GitHub Actions to open tested PRs—shipping only when speed and data gates pass.
+
+---
+
+### Open Source — [`touch-qa-mcp`](https://github.com/emiliordgz88-rgb/touch-qa-mcp)
+*Zero-dependency MCP server for real multi-touch mobile gestures, changed-frame motion contact sheets, and Chrome / Safari WebKit QA*
+
+- **Real Multi-Touch Over Raw CDP:** Dispatches native 60 Hz eased `tap`, `hold`, `drag`, `swipe`, and two-finger `pinch` gestures with visible finger rings and fading motion trails — no Mac, Xcode simulator, or physical phone required.
+- **Vision-First Motion Contact Sheets:** Records screencast frames during gestures and stitches only changed frames into one timestamped contact sheet PNG so AI coding agents can verify animations and touch physics in a single image call.
+- **Dual Engine + Automated Tests:** Zero runtime npm dependencies (`Node 22+` built-in `WebSocket`), optional `Playwright WebKit` for Safari checks, custom `window.__touchQARegister` state diffs, and a self-contained gesture playground with passing E2E tests.
 
 ---
 
